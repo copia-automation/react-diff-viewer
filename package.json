@@ -61,8 +61,8 @@
     "@types/react-dom": "19.3.0",
     "@typescript-eslint/eslint-plugin": "8.72.1",
     "@typescript-eslint/parser": "8.72.1",
-    "@vitejs/plugin-react": "6.1.2",
-    "@vitest/web-worker": "5.0.5",
+    "@vitejs/plugin-react": "6.3.1",
+    "@vitest/web-worker": "5.1.2",
     "esbuild": "0.28.2",
     "eslint": "10.14.0",
     "eslint-plugin-react": "7.37.5",
@@ -74,7 +74,7 @@
     "resize-observer-polyfill": "1.5.1",
     "sass": "1.106.1",
     "typescript": "6.0.3",
-    "vite": "8.3.7",
-    "vitest": "5.0.5"
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
   }
 }
